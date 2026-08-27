@@ -17,7 +17,7 @@ def bubble_sort(lista):
     intercambios = 0
     n = len(lista)
 
-    # Ejecuta n - 1 recorridos para ordenar toda la lista.
+    # Ejecuta n - 1 recorridos para ordenar toda la lista
     for i in range(n - 1):
         # Compara elementos que estan al lado hasta la parte ya ordenada
         for j in range(0, n-i-1):
@@ -27,15 +27,15 @@ def bubble_sort(lista):
             # Si estan en orden incorrecto, intercambia sus posiciones
             if lista[j] > lista[j+1]:
                 lista[j], lista[j+1] = lista[j+1], lista[j]
-                # Registra cada intercambio realizado.
+                # Registra cada intercambio realizado
                 intercambios += 1
 
-        # Muestra el estado de la lista al terminar el recorrido.
+        # Muestra el estado de la lista al terminar el recorrido
         
         print(f"\nLista después del recorrido {i + 1}:")
         print(lista)
 
-    # Devuelve la lista ordenada y las cantidades registradas.
+    # Cantidades registradas
     print('\n')
     print(f"Comparaciones: {comparaciones}")
     print(f"Intercambios: {intercambios}")
