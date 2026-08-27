@@ -1,22 +1,30 @@
 import random
+'''
+Bubble sort
+Hecho por:
+Jose Maurcio Ramirez Chichilla
+Saúl Sáenz Vargas
+
+link de github:
+https://github.com/Maurc-pm/Lab3.git
+'''
+
 
 
 def bubble_sort(lista):
-    # Inicializa los contadores de comparaciones e intercambios.
+    # Inicializa los contadores y tam de la lista
     comparaciones = 0
     intercambios = 0
-
-    # Obtiene la cantidad de elementos de la lista.
     n = len(lista)
 
     # Ejecuta n - 1 recorridos para ordenar toda la lista.
     for i in range(n - 1):
-        # Compara elementos vecinos hasta la parte ya ordenada.
+        # Compara elementos que estan al lado hasta la parte ya ordenada
         for j in range(0, n-i-1):
-            # Registra cada comparación entre dos elementos.
+            # Registra cada comparación entre dos elementos
             comparaciones += 1
 
-            # Si están en orden incorrecto, intercambia sus posiciones.
+            # Si estan en orden incorrecto, intercambia sus posiciones
             if lista[j] > lista[j+1]:
                 lista[j], lista[j+1] = lista[j+1], lista[j]
                 # Registra cada intercambio realizado.
@@ -34,22 +42,16 @@ def bubble_sort(lista):
 
 
 def main():
-    # Genera una lista de 20 números enteros aleatorios.
     datos = [random.randint(1, 100) for _ in range(20)]
 
-    # Muestra la lista antes de ordenar.
     print("Lista original:")
     print(datos)
 
-    # Conserva una copia para ordenar sin modificar la lista original.
+    #Se hace una copia
     lista = datos.copy()
-
-    # Ordena la copia y recibe los contadores de operaciones.
     bubble_sort(lista)
 
     print('\n')
-
-    # Muestra el resultado final y los contadores.
     print("Lista despues de ordenar:")
     print(lista)
 
