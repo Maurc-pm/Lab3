@@ -12,7 +12,6 @@ https://github.com/Maurc-pm/Lab3.git
 
 
 def bubble_sort(lista):
-    # Inicializa los contadores y tam de la lista
     comparaciones = 0
     intercambios = 0
     n = len(lista)
@@ -32,13 +31,10 @@ def bubble_sort(lista):
 
         # Muestra el estado de la lista al terminar el recorrido
         
-        print(f"\nLista después del recorrido {i + 1}:")
+        print(f"\nLista despues del recorrido {i + 1}:")
         print(lista)
 
-    # Cantidades registradas
-    print('\n')
-    print(f"Comparaciones: {comparaciones}")
-    print(f"Intercambios: {intercambios}")
+    return lista, comparaciones, intercambios
 
 
 def main():
@@ -49,11 +45,16 @@ def main():
 
     #Se hace una copia
     lista = datos.copy()
-    bubble_sort(lista)
+    lista, comparaciones, intercambios = bubble_sort(lista)
 
-    print('\n')
+
+    print("\nLista original:")
+    print(datos)
     print("Lista despues de ordenar:")
     print(lista)
+    print('\n')
+    print(f"Comparaciones: {comparaciones}")
+    print(f"Intercambios: {intercambios}")
 
 if __name__ == "__main__":
     main()
